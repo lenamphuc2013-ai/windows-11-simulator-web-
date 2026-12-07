@@ -31,6 +31,7 @@ Chỉ cần mở link là dùng được ngay, không cần tải hay cài đặ
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/86d951f1-b3a9-4383-bcae-2c33a9103dbb" />
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/84fed51a-5b92-4c3c-8e12-576d186553bc" />
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/622ec5f8-6364-49ac-ae0a-977811d1e08a" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/d82f525e-6d23-482f-8f93-6d4b6708a201" />
 
 
 ## 💡 Về dự án
